@@ -1,0 +1,17 @@
+# LiDAR configuration (example)
+sensor:
+  frame_id: lidar_link
+  hz: 10
+  max_range_m: 10.0
+  min_range_m: 0.02
+  angle_min_deg: -180
+  angle_max_deg: 179
+  angle_increment_deg: 1.0
+processing:
+  voxel_size_m: 0.05
+  clustering_eps_m: 0.3
+  clustering_min_samples: 4
+grid:
+  width_m: 20.0
+  height_m: 20.0
+  resolution_m: 0.1
